@@ -1,0 +1,49 @@
+% 第1章 绪论（示范章：图/表/公式/引用各示范一次，写完即可删改）
+\chapter{绪论}
+
+\section{研究背景}
+
+本节示范正文与文献引用的写法。学位论文写作中，所有事实性论断都应有出处，
+例如拜占庭将军问题最早由 Lamport 等人提出\cite{lamport1982byzantine}，
+学术排版系统的设计哲学可参考文献\cite{knuth1984texbook}。
+引用一律使用 \verb|\cite{...}|，禁止手敲「[1]」。
+
+\section{插图示范}
+
+插图必须同时具备双语题注和 \verb|fig:| 前缀标签，正文用 \verb|\ref| 引用，
+如图\ref{fig:arch}所示。
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.6\textwidth]{demo_arch.png}
+  \bilingualcaption{示例系统架构}{Demo System Architecture}
+  \label{fig:arch}
+\end{figure}
+
+\section{表格示范}
+
+表格使用三线表，题注置于表上方，如表\ref{tab:compare}所示。
+
+\begin{table}[htbp]
+  \centering
+  \bilingualcaption{两种方案对比}{Comparison of Two Schemes}
+  \label{tab:compare}
+  \begin{tabular}{lcc}
+    \toprule
+    指标 & 方案 A & 方案 B \\
+    \midrule
+    吞吐量（TPS） & 1200 & 1500 \\
+    确认延迟（ms） & 85 & 62 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\section{公式示范}
+
+行间公式自动按章编号，正文用 \verb|\eqref| 引用。
+设系统总开销为通信开销与计算开销之和：
+\begin{equation}
+  C_{\mathrm{total}} = C_{\mathrm{comm}} + C_{\mathrm{comp}}
+  \label{eq:cost}
+\end{equation}
+由式\eqref{eq:cost}可知，优化任一项均可降低总开销。

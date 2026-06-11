@@ -1,0 +1,19 @@
+# LaTeX 编译产物
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.bcf
+*.blg
+*.run.xml
+*.fdb_latexmk
+*.fls
+thesis/main.pdf
+
+# DOCX 构建产物
+main_版式1.docx
+main_版式1.docx.bak_*
+.reference_normalized.docx
+.main.flat.tex
+.main.pandoc.docx
